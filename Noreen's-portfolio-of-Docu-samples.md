@@ -1,9 +1,12 @@
 # Table of contents
-1 [My topic title](#title-of-my-document)
+1. [My topic title](#title-of-my-document)
+2. [My topic subtitle](#subtitle-of-my-document)
+3. [Biodiversity](#biodiversity)
+
+
  
-2 [My topic subtitle](##subtitle) 
 # Title of my document
-## Subtitle
+## Subtitle of my document
 
 Here's my documentation
 
@@ -20,6 +23,10 @@ Here's my documentation
 
 
 ![This is a plant](https://github.com/Noreen-design/software-documentation-noreen/blob/main/clematis-nelly-moser.jpg)
+
+### Biodiversity
+
+Here's my documentation
 
 
 
