@@ -14,6 +14,8 @@ Here's my documentation
 | col1 text | col2 text | col3 text |
 ---|---|---
 
+![This is a bird](https://github.com/Noreen-design/software-documentation-noreen/blob/main/swallow.jpg)
+
 
 
 
