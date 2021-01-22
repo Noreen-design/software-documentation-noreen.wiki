@@ -1,7 +1,9 @@
 # Table of contents
-1 [My topic title](#title-of-my-document) 
+1 [My topic title](#title-of-my-document)
+ 
+2 [My topic subtitle](##subtitle) 
 # Title of my document
-## Sub title
+## Subtitle
 
 Here's my documentation
 
