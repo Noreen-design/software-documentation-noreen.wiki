@@ -94,7 +94,7 @@ _Choose an appropriate heading for your reference information, then list it. Oft
 
 
 
-
+![This is a powerpoint smartart graphic](https://github.com/Noreen-design/software-documentation-noreen/blob/main/powerpoint-smartart.PNG)
 
 
 
