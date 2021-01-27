@@ -97,6 +97,13 @@ _Choose an appropriate heading for your reference information, then list it. Oft
 ![This is a powerpoint smartart graphic](https://github.com/Noreen-design/software-documentation-noreen/blob/main/powerpoint-smartart.PNG)
 
 
+| col1 | col2 | col3 |
+--- | --- | ---
+| col1 text | col2 text | col3 text |
+---|---|---
+
+
+
 
 
 
