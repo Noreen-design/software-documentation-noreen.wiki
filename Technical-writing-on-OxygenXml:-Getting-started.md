@@ -36,6 +36,7 @@ DITA is an XML standard, an architectural approach, and a writing methodology, d
 
 
 
+
 ### Detailed Overview
 
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
