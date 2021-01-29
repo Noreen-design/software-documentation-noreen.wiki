@@ -1,7 +1,7 @@
 # Table of contents
 1. [My topic title](#title-of-my-document)
 2. [My topic subtitle](#subtitle-of-my-document)
-3. [Biodiversity](#biodiversity)
+
 
 
  
@@ -19,14 +19,6 @@ Here's my documentation
 | col1 text | col2 text | col3 text |
 ---|---|---
 
-![This is a bird](https://github.com/Noreen-design/software-documentation-noreen/blob/main/swallow.jpg)
-
-
-![This is a plant](https://github.com/Noreen-design/software-documentation-noreen/blob/main/clematis-nelly-moser.jpg)
-
-### Biodiversity
-
-Here's my documentation
 
 
 
@@ -34,11 +26,11 @@ Here's my documentation
 
 
 
-## Github wiki features
+## heading
 
 ### Summary
 
-_You can host documentation for your repository in a wiki, so that others can use and contribute to your project. Every GitHub repository comes equipped with a section for hosting documentation, called a wiki
+You will ...
 
 ### Detailed Overview
 
@@ -94,7 +86,6 @@ _Choose an appropriate heading for your reference information, then list it. Oft
 
 
 
-![This is a powerpoint smartart graphic](https://github.com/Noreen-design/software-documentation-noreen/blob/main/powerpoint-smartart.PNG)
 
 
 | col1 | col2 | col3 |
@@ -103,11 +94,7 @@ _Choose an appropriate heading for your reference information, then list it. Oft
 ---|---|---
 
 
-<div align="left">
-  <a href="https://www.youtube.com/watch?v=PiCWAIiKx78">
-<img src="https://img.youtube.com/vi/v=PiCWAIiKx78/0.jpg"style="width:100%;">
-  </a>
-</div>
+
 
 
 
