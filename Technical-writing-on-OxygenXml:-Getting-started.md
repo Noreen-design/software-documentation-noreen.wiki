@@ -1,23 +1,23 @@
-# Table of contents
-1. [My topic title](#title-of-my-document)
-2. [My topic subtitle](#subtitle-of-my-document)
+# Technical writing using OxygenXML: Getting started
+## Summary
+
+Whether you are new to Technical writing or not, this software will allow you to structure your writing. Using Oxygen XML Web Author you can collaborate with other members of your team to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
+
+Oxygen includes out-of-the box support for DITA (including DITA specializations).
+DITA is an XML standard, an architectural approach, and a writing methodology, developed by technical communicators for technical communicators. DITA stands for the Darwin Information Typing Architecture. 
+---|
+
+###  Table of contents
+1. [How to download a trial version of OxygenXML author](#How-to-download-a-trial-version-of-OxygenXML-author)
+2. [Creating a DITA map](#Creating-a-DITA-map)
+3. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
+
+
+
 
 
 
  
-# Title of my document
-## Subtitle of my document
-
-Here's my documentation
-
-
-| column 1 | column 2 | column 3 |
----|---|---
-
-| col1 | col2 | col3 |
----|---|---
-| col1 text | col2 text | col3 text |
----|---|---
 
 
 
@@ -26,11 +26,15 @@ Here's my documentation
 
 
 
-## heading
 
-### Summary
+## How to download a trial version of OxygenXML author
 
-You will ...
+### You can get started using your 30 day trial version
+1. Open your browser and navigate to https://www.oxygenxml.com
+2. Place your cursor over Products and you will see the following
+
+
+
 
 ### Detailed Overview
 
@@ -38,15 +42,13 @@ _In this section provide the details related to your conceptual information. Thi
 
 ### Example
 
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept
 
 
-
-Task topic:
-
+## Creating a DITA map
 
 
-## Task
+## Creating a task inside this DITA map
 
 ### Summary
 
@@ -92,6 +94,20 @@ _Choose an appropriate heading for your reference information, then list it. Oft
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 ---|---|---
+
+
+Here's my documentation
+
+
+| column 1 | column 2 | column 3 |
+---|---|---
+
+| col1 | col2 | col3 |
+---|---|---
+| col1 text | col2 text | col3 text |
+---|---|---
+
+
 
 
 
