@@ -55,6 +55,8 @@ can be found at https://www.oxygenxml.com
 
 In 'Other resources' you will be able to access learning DITA with Oxygen
 
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/other-resources2.PNG)
+
 
 To get the most out of OxygenXML Author, start here
 
