@@ -35,7 +35,13 @@ DITA stands for the Darwin Information Typing Architecture.
 2. Place your cursor over Products and you will see the following
 
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-products.PNG)
+
 3. Select OxygenXML Author
+
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-author.PNG)
+
+4. Select Get a trial from the menu
+
 
 
 
