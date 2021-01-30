@@ -1,4 +1,4 @@
-# Technical writing using OxygenXML: Getting started
+# Technical writing using OxygenXML Author: Getting started
 ## Firstly, why use OxygenXML Author?
 
 This software will allow you to structure your writing. Oxygen XML Web Author will also allow you to collaborate with other members of your team and to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
@@ -56,6 +56,7 @@ To get the most out of OxygenXML Author, start here
 ### What will you see?
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Welcome.PNG)
+
 
 
 The Welcome dialog box presents;
