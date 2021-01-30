@@ -42,6 +42,10 @@ DITA stands for the Darwin Information Typing Architecture.
 
 4. Select Get a trial from the menu
 
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-author2.PNG)
+
+5. Fill in the form that appears and download your 30 day trial version
+
 
 
 
