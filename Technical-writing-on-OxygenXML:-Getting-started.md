@@ -12,8 +12,9 @@ DITA stands for the Darwin Information Typing Architecture.
 1. [How to download a trial version of OxygenXML Author](#How-to-download-a-trial-version-of-OxygenXML-author)
 2. [Getting started](#Getting-started)
 > 2.1. [Resources](#Resources)
-3. [Creating a DITA map](#Creating-a-DITA-map)
-4. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
+3. [Opening OxygenXML Author for the first time](#Opening-OxygenXML-Author-for-the-first-time)
+4. [Creating a DITA map](#Creating-a-DITA-map)
+5. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
 
 
 ## How to download a trial version of OxygenXML Author
@@ -60,10 +61,10 @@ To get the most out of OxygenXML Author, start here
 
 
 The Welcome dialog box presents;
-* upcoming events, 
-* useful video demonstrations, 
-* helpful resources, 
-* the tip of the day, 
+* upcoming events 
+* useful video demonstrations 
+* helpful resources 
+* the tip of the day
 * gives you easy access to recently used files and projects
 * and allows you to create new ones
 
@@ -101,44 +102,39 @@ _In this section example on performing the steps to achieve the expected result.
 
 
 
-Reference topic:
+
 
 
 
 ## Reference
 
-### Summary
+### There are three different types of OxygenXML.
 
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
+
+| oXygen XML Editor | oXygen XML Developer | oXygen XML Author |
+--- | --- | ---
+| oXygen XML Editor is the flagship product, containing both authoring and development support  | oXygen XML Developer is specially designed for developers | oXygen XML Author is based on visual editing and was specially created for the content authors |
+---|---|---
+| Editor = Author + Developer | XML schema/ XSLT/ XQuery development and debugging | Keeps only the relevant authoring features of the Editor. Comes with support for common document types like DITA, Docbook, TEI, etc. |
+---|---|---
+
+
+So if you need only to visually edit XML documents and publish them to various output formats, then you most probably need only the Author functionality.
+If you perchance need also to develop XSL stylesheets or schemas, then you need the development features as well, so you should consider the Editor. 
+
+
+
+
+| col1 | col2 | col3 |
+---|---|---
+| col1 text | col2 text | col3 text |
+---|---|---
+
+
 
 ### <Freestyle Heading>
 
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
-
-
-
-
-
-| col1 | col2 | col3 |
---- | --- | ---
-| col1 text | col2 text | col3 text |
----|---|---
-
-
-Here's my documentation
-
-
-| column 1 | column 2 | column 3 |
----|---|---
-
-| col1 | col2 | col3 |
----|---|---
-| col1 text | col2 text | col3 text |
----|---|---
-
-
-
-
 
 
 
