@@ -59,6 +59,11 @@ In 'Other resources' you will be able to access learning DITA with Oxygen
 
 On the blog page you will see it's possible to search for any information you may need
 
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources-blog.PNG)
+
+And on the Videos page you will find all past webinars, upcoming and past events and much more
+
+
 
 To get the most out of OxygenXML Author, you can start here
 
