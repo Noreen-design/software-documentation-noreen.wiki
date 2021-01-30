@@ -63,7 +63,7 @@ The Welcome dialog box presents;
 * helpful resources, 
 * the tip of the day, 
 * gives you easy access to recently used files and projects
-* And allows you to create new ones
+* and allows you to create new ones
 
 ## Creating a DITA map
 ### Why is this important?
