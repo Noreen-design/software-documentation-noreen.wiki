@@ -55,6 +55,7 @@ To get the most out of OxygenXML Author, start here
 ## Opening OxygenXML Author for the first time
 ### What will you see?
 
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Welcome.PNG)
 
 
 The Welcome dialog box presents;
