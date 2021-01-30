@@ -46,6 +46,7 @@ Resources can be found at https://www.oxygenxml.com
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources.PNG
 
+
 To get the most out of OxygenXML Author, start here
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/getting-started-ug.PNG)
