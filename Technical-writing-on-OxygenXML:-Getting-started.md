@@ -140,8 +140,10 @@ So if you need only to visually edit XML documents and publish them to various o
 If you perchance need also to develop XSL stylesheets or schemas, then you need the development features as well, so you should consider the Editor. 
 
 
-note - can put in later - a table from the link below with all the common shortcut keys
+note - can put in later - a table from the link below with all the common shortcut keys (can export it as html page from the site link below)
 https://www.oxygenxml.com/doc/versions/23.0/ug-author/topics/common-shortcut-keys.html
+
+for a full list of shortcut keys, its within the application Preferences > options , menu shortcut keys
 
 | col1 | col2 | col3 |
 ---|---|---
