@@ -61,7 +61,7 @@ On the blog page you will see it's possible to search for any information you ma
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources-blog.PNG)
 
-And on the Videos page you will find all past webinars, upcoming and past events and much more
+And on the Videos page you will find many videos, and under company > events you can find all past and upcoming events
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/useful-webinar-tips.PNG)
 
