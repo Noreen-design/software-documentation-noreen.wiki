@@ -1,10 +1,11 @@
 # Technical writing using OxygenXML: Getting started
 ## Summary
 
-Whether you are new to Technical writing or not, this software will allow you to structure your writing. Using Oxygen XML Web Author you can collaborate with other members of your team to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
+Whether you are new to Technical writing or not, this software will allow you to structure your writing. Oxygen XML Web Author will also allow you to collaborate with other members of your team and to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
 
 Oxygen includes out-of-the box support for DITA (including DITA specializations).
-DITA is an XML standard, an architectural approach, and a writing methodology, developed by technical communicators for technical communicators. DITA stands for the Darwin Information Typing Architecture. 
+DITA is an XML standard, an architectural approach, and a writing methodology, developed by technical communicators for technical communicators. 
+DITA stands for the Darwin Information Typing Architecture. 
 ---|
 
 ###  Table of contents
@@ -29,11 +30,12 @@ DITA is an XML standard, an architectural approach, and a writing methodology, d
 
 ## How to download a trial version of OxygenXML author
 
-### You can get started using your 30 day trial version
+### Get started using your 30 day trial version
 1. Open your browser and navigate to https://www.oxygenxml.com
 2. Place your cursor over Products and you will see the following
 
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-products.PNG)
+3. Select OxygenXML Author
 
 
 
