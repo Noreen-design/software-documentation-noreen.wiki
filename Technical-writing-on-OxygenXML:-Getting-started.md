@@ -44,6 +44,7 @@ DITA stands for the Darwin Information Typing Architecture.
 ### Resources
 Resources can be found at https://www.oxygenxml.com
 
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources.PNG)
 
 
 
@@ -51,6 +52,18 @@ To get the most out of OxygenXML Author, start here
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/getting-started-ug.PNG)
 
+## Opening OxygenXML Author for the first time
+### What will you see?
+
+
+
+The Welcome dialog box presents;
+* upcoming events, 
+* useful video demonstrations, 
+* helpful resources, 
+* the tip of the day, 
+* gives you easy access to recently used files and projects
+* And allows you to create new ones
 
 ## Creating a DITA map
 ### Why is this important?
