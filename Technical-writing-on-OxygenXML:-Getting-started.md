@@ -39,12 +39,6 @@ DITA stands for the Darwin Information Typing Architecture.
 ### Resources can be found at https://www.oxygenxml.com
 
 
-* Documentation
-* Videos
-* Blog
-
-![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources.PNG)
-
 
 
 ## Creating a DITA map
