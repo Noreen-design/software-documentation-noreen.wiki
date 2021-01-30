@@ -48,6 +48,7 @@ Resources can be found at https://www.oxygenxml.com
 
 To get the most out of OxygenXML Author, start here
 
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/getting-started-ug.PNG)
 
 
 ## Creating a DITA map
