@@ -1,5 +1,5 @@
 # Technical writing using OxygenXML: Getting started
-## Summary
+## Firstly, why use OxygenXML Author?
 
 Whether you are new to Technical writing or not, this software will allow you to structure your writing. Oxygen XML Web Author will also allow you to collaborate with other members of your team and to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
 
@@ -9,28 +9,13 @@ DITA stands for the Darwin Information Typing Architecture.
 ---|
 
 ###  Table of contents
-1. [How to download a trial version of OxygenXML author](#How-to-download-a-trial-version-of-OxygenXML-author)
+1. [How to download a trial version of OxygenXML Author](#How-to-download-a-trial-version-of-OxygenXML-author)
 2. [Creating a DITA map](#Creating-a-DITA-map)
 3. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
 
 
+## How to download a trial version of OxygenXML Author
 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-## How to download a trial version of OxygenXML author
-
-### Get started using your 30 day trial version
 1. Open your browser and navigate to https://www.oxygenxml.com
 2. Place your cursor over Products and you will see the following
 
@@ -46,19 +31,23 @@ DITA stands for the Darwin Information Typing Architecture.
 
 5. Fill in the form that appears and download your 30 day trial version
 
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-author4.PNG)
+
+
+## Getting started
+### Resources
 
 
 
-### Detailed Overview
+
+## Creating a DITA map
+### Why is this important?
 
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 
 ### Example
 
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept
-
-
-## Creating a DITA map
 
 
 ## Creating a task inside this DITA map
