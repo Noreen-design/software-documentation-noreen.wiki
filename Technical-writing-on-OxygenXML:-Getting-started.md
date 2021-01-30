@@ -35,8 +35,14 @@ DITA stands for the Darwin Information Typing Architecture.
 
 
 ## Getting started
-### Resources
+### Resources can be found at https://www.oxygenxml.com
 
+
+* Documentation
+* Videos
+* Blog
+
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources.PNG)
 
 
 
