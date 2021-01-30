@@ -1,7 +1,7 @@
 # Technical writing using OxygenXML: Getting started
 ## Firstly, why use OxygenXML Author?
 
-Whether you are new to Technical writing or not, this software will allow you to structure your writing. Oxygen XML Web Author will also allow you to collaborate with other members of your team and to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
+This software will allow you to structure your writing. Oxygen XML Web Author will also allow you to collaborate with other members of your team and to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
 
 Oxygen includes out-of-the box support for DITA (including DITA specializations).
 DITA is an XML standard, an architectural approach, and a writing methodology, developed by technical communicators for technical communicators. 
@@ -10,8 +10,10 @@ DITA stands for the Darwin Information Typing Architecture.
 
 ###  Table of contents
 1. [How to download a trial version of OxygenXML Author](#How-to-download-a-trial-version-of-OxygenXML-author)
-2. [Creating a DITA map](#Creating-a-DITA-map)
-3. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
+2. [Getting started](#Getting-started)
+> 2.1. [Resources](#Resources)
+3. [Creating a DITA map](#Creating-a-DITA-map)
+4. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
 
 
 ## How to download a trial version of OxygenXML Author
@@ -39,9 +41,12 @@ DITA stands for the Darwin Information Typing Architecture.
 
 
 ## Getting started
-### Resources can be found at https://www.oxygenxml.com
+### Resources
+Resources can be found at https://www.oxygenxml.com
 
-![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources.PNG)
+![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources.PNG
+
+To get the most out of OxygenXML Author, start here
 
 
 
