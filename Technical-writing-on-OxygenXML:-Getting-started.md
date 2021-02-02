@@ -81,6 +81,10 @@ The Welcome dialog box presents;
 
 
 ## Get to know the Interface
+### Perspectives
+* Editor perspective 
+* DITA perspective
+* Database perspective
 
 
 ## Creating a DITA map
