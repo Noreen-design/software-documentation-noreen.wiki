@@ -1,7 +1,7 @@
 # Technical writing using OxygenXML Author: Getting started
 ## Firstly, why use OxygenXML Author?
 
-This software will allow you to structure your writing. Oxygen XML Web Author will also allow you to collaborate with other members of your team and to contribute, modify, and compare content from anywhere on desktops, tablets, and mobile devices.
+Oxygen XML Author is an XML editor and is a complete XML development and authoring solution. It is a cross-platform application available on all the major operating systems (Windows, Mac OS X, Linux, Solaris) and can be used either as a standalone application or as an Eclipse plugin.
 
 Oxygen includes out-of-the box support for DITA (including DITA specializations).
 DITA is an XML standard, an architectural approach, and a writing methodology, developed by technical communicators for technical communicators. 
