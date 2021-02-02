@@ -164,7 +164,9 @@ Running along the top of the editor window, you'll see a set of breadcrumbs that
 ## Show Tags
 This is to see exactly where you are in the structure of your document.
 * You can show the tags graphically in the Author view. 
-* There are several levels of tag visibility that you can choose using the Tags Display Mode drop-down menu on the toolbar 
+* There are several levels of tag visibility that you can choose using the Tags Display Mode drop-down menu on the toolbar
+ ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Tags.PNG)
+
 
 
 ## Creating a DITA map
