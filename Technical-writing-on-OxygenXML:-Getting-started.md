@@ -159,6 +159,8 @@ Note: when you are editing an XML document, you have to make sure that your edit
 ## The Document Breadcrumbs
 Running along the top of the editor window, you'll see a set of breadcrumbs that shows you exactly where the insertion point is in the structure of your document. You can click any element in the breadcrumbs to select that entire element in your document.
 
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/breadcrumbs.PNG)
+
 
 
 ## Creating a DITA map
