@@ -99,8 +99,11 @@ Each of these perspectives has an interface layout for the specific editing envi
 
 ### Editing mode
 * Text - This mode presents the source of an XML document.
+> The Text mode editor in Oxygen XML Author is designed to be a simple, yet powerful, XML source editor. It provides support to help you edit, transform, and debug XML-based documents. It is similar to other common text editors, but Oxygen XML Author also includes specialized editing actions, a powerful Content Completion Assistant, and many other unique features.
 * Grid - This mode displays an XML document as a structured grid of nested tables.
+> The Oxygen XML Author Grid editing mode displays the XML document as a structured grid of nested tables where the text content can be modified without directly interacting with the XML markup. This is helpful for non-technical users who want to edit text content without modifying the XML markup. You can easily expand or collapse elements within the table and the document structure can be changed with simple drag/drop or copy/paste operations.
 * Author - This mode enables you to edit in a WYSIWYG-like editor.
+> The Author editing mode in Oxygen XML Author allows you to visually edit XML documents in a user-friendly interface that is similar to a WYSIWYG word processor. Oxygen XML Author provides support for visually editing the most commonly used XML vocabularies in Author mode, including DITA, DocBook, TEI, and XHTML. Adding text content is as simple as doing so in a standard text editor but the content is rendered similar to how you will see it in the output. Tables, images, and media objects (such as videos) are also rendered comparable to the output.
 
 
 
