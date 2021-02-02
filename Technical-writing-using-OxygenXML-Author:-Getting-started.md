@@ -168,6 +168,10 @@ This is to see exactly where you are in the structure of your document.
 
 The Outline view shows you the structure of your document in outline format. You can use it to select elements, or to move elements around in the document.
 
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/outline-view.PNG)
+
+It's possible to configure the Outline view to determine what is shown for example; element names, attributes, and comments. You can also filter the Outline view to show only elements with a certain name.
+
 
 
 
