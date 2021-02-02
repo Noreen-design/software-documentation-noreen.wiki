@@ -173,7 +173,15 @@ The Outline view shows you the structure of your document in outline format. You
 It's possible to configure the Outline view to determine what is shown for example; element names, attributes, and comments. You can also filter the Outline view to show only elements with a certain name.
 
 
+**Cut and Paste, Drag and Drop**
 
+You can cut and paste or drag and drop text, but when you do this in Author view, it is important to remember that you are actually moving blocks of XML. When you cut and paste or drag and drop a block of XML, the result has to be valid both where the content is inserted, and where it is removed from.
+
+A big part of doing this correctly is to make sure that you pick up the right block of text in the first place. Using the breadcrumbs or Outline view, or showing tags and using them to select content, can help ensure that you are selecting the right chunk of XML.
+
+If you do try to paste or drop a chunk of XML somewhere that is not valid, Oxygen XML Author warns you and tries to suggest actions that make it valid (such as by removing surrounding elements from the chunk you are moving, by creating a new element at the destination, or by inserting it in a nearby location).
+
+If you are using Author mode, you can also switch to Text mode to see exactly which bits of XML you are selecting and moving.
 
 
 
