@@ -13,9 +13,10 @@ DITA stands for the Darwin Information Typing Architecture.
 2. [Before getting started](#Before-getting-started)
 > 2.1. [Resources](#Resources)
 3. [Opening OxygenXML Author for the first time](#Opening-OxygenXML-Author-for-the-first-time)
-4. [Creating a DITA map](#Creating-a-DITA-map)
-5. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
-6. [Reference](#Reference)
+4. [Get to know the Interface](#Get-to-know-the-Interface)
+5. [Creating a DITA map](#Creating-a-DITA-map)
+6. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
+7. [Reference](#Reference)
 
 
 ## How to download a trial version of OxygenXML Author
@@ -77,6 +78,10 @@ The Welcome dialog box presents;
 * the tip of the day
 * gives you easy access to recently used files and projects
 * and allows you to create new ones
+
+
+## Get to know the Interface
+
 
 ## Creating a DITA map
 ### Why is this important?
