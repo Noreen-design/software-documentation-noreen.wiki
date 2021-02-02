@@ -105,6 +105,35 @@ Each of these perspectives has an interface layout for the specific editing envi
 * Author - This mode enables you to edit in a WYSIWYG-like editor.
 > The Author editing mode in Oxygen XML Author allows you to visually edit XML documents in a user-friendly interface that is similar to a WYSIWYG word processor. Oxygen XML Author provides support for visually editing the most commonly used XML vocabularies in Author mode, including DITA, DocBook, TEI, and XHTML. Adding text content is as simple as doing so in a standard text editor but the content is rendered similar to how you will see it in the output. Tables, images, and media objects (such as videos) are also rendered comparable to the output.
 
+## Default layout
+Regardless of the perspective or editing mode that you are working with, the default layout consists of the following areas:
+
+* Menus 
+> Most of the menus are common for all types of documents, but Oxygen XML Author also includes some context-sensitive and framework-specific menus and actions that are only available for a specific context or type of document.
+* Toolbars
+> Some of the toolbars are common for all perspectives, editing modes, and types of documents, while others are specific to the particular perspective or mode. Some toolbars are also framework-specific, depending on the type of document that is being edited. 
+* Helper Views
+> Oxygen XML Author includes a large variety of dockable views to assist you with editing, viewing, searching, validating, transforming, and organizing your documents. Many of the views also contain useful contextual menu actions, toolbar buttons, or menus. The most commonly used views for each perspective and editing mode are displayed by default and you can choose to display others to suit your specific needs. The layout of the views can also be configured according to your preferences.
+* Editor pane
+> The main editing area in the center of the application. Each editing mode provides a main editor pane where you spend most of your time reading, editing, applying markup, and validating your documents. The editor pane in each editing mode also includes a variety of contextual menu actions and other features to help streamline your editing tasks. Each file that has been opened has a tab at the top of the editing pane and there are several ways to switch between tabs or move them.
+* Perspectives
+> Oxygen XML Author includes several different perspectives that you can use to work with your documents. The Editor perspective is the most commonly used perspective used for displaying and editing the content of your XML documents, and it is the default perspective when you start Oxygen XML Author for the first time. Oxygen XML Author also includes a Database perspective that allows you to manage databases.
+* Status Bar
+> The status bar at the bottom of the application contains some useful information when you are working with documents. 
+
+
+## Supported Document Types
+* XML documents
+* JavaScript documents
+* CSS documents
+* LESS documents
+* Markdown documents
+
+
+## Creating your first XML Document
+Select File > New, or click the New button on the toolbar. The new document wizard appears.
+
+
 
 
 
