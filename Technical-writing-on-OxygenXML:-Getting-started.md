@@ -135,7 +135,29 @@ Select File > New, or click the New button on the toolbar. The new document wiza
 
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/new-xml-document.PNG)
 
+* You can create a new XML document from scratch by choosing one of the available types in the wizard. 
+* You can also create one from a template by choosing a template from the Global templates or Framework templates folders. 
+* You can find templates for DITA or DocBook document types in the Framework templates folder. 
+* If your company has created its own templates, you can also find them there. 
+After you use this dialog box to create a few documents, those document types will appear in the Recently used folder, which allows you to easily create other new documents of those types.
 
+For some document types, you may find a lot of different templates. For example, there are numerous templates for DocBook documents, and DITA topic types and maps.
+
+### How to structure your first Document
+Every XML document type has a particular structure that you must follow as you write and edit the document. Some document types give you a lot of choices, while others give you very few. You need to make sure that your document follows the particular structure for the document type you are creating. So:
+* At any given location in the document, there are only certain XML elements allowed. Oxygen XML Author helps you determine which elements are allowed. In Author mode, when you press Enter, Oxygen XML Author assumes that you want to enter a new element and shows you a list of elements that can be created in this location. Keep typing until the element you want is highlighted and press Enter to insert the element. If you want to view the overall structure of a document and see what is allowed (and where), you can use the Model view (Window > Show View > Model).
+
+* When you create certain elements, you may find that your text gets a jagged red underline and you get a warning that your content is invalid. This is usually because the element you have just created requires certain other elements inside of it. Your document will be invalid until you create those elements. Oxygen XML Author helps you with this. If there is only one possible element that can go inside the element you just created, Oxygen XML Author creates it for you. However, if there is more than one possibility, you have to create the appropriate elements yourself. In many cases, Oxygen XML Author presents XML Quick Fixes that help you resolve errors by offering proposals to quickly fix problems such as missing required attributes or invalid elements.
+
+
+## How to edit your first document
+* Oxygen XML Author provides the normal cut, copy, and paste options as well as drag and drop editing. 
+Note: when you are editing an XML document, you have to make sure that your edits respect the structure of the XML document type. In fact, you are often editing the structure as well as the content of your document.
+* Oxygen XML Author provides many tools to help you edit your structure and to keep your structure valid while editing text.
+
+
+## The Document Breadcrumbs
+Running along the top of the editor window, you'll see a set of breadcrumbs that shows you exactly where the insertion point is in the structure of your document. You can click any element in the breadcrumbs to select that entire element in your document.
 
 
 
