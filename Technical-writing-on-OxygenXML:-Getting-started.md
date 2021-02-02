@@ -82,9 +82,7 @@ The Welcome dialog box presents;
 
 ## Get to know the Interface
 ### Perspectives
-* Editor perspective 
-* DITA perspective
-* Database perspective
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Editor-perspective.PNG)
 
 
 ## Creating a DITA map
