@@ -97,6 +97,14 @@ Each of these perspectives has an interface layout for the specific editing envi
 * Database - Used to browse and manage databases.
 
 
+### Editing mode
+* Text - This mode presents the source of an XML document.
+* Grid - This mode displays an XML document as a structured grid of nested tables.
+* Author - This mode enables you to edit in a WYSIWYG-like editor.
+
+
+
+
 ## Creating a DITA map
 ### Why is this important?
 
