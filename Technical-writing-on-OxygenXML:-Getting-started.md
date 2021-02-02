@@ -92,6 +92,11 @@ The Welcome dialog box presents;
 
 Each of these perspectives has an interface layout for the specific editing environment. So there is a unique set of interface objects, toolbars, views, and features for each. You can change the perspective by selecting one of the above icons in the top-right corner of Oxygen XML Author or by selecting the perspective from the Window > Open Perspective menu.
 
+* Editor - Used to edit XML documents.
+* DITA - Provides an editing environment with default side-views and other interface components that are optimal for working with DITA projects.
+* Database - Used to browse and manage databases.
+
+
 ## Creating a DITA map
 ### Why is this important?
 
