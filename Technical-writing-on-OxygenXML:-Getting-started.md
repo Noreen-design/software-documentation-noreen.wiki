@@ -82,10 +82,15 @@ The Welcome dialog box presents;
 
 ## Get to know the Interface
 ### Perspectives
+
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Editor-perspective.PNG)
+
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Dita-perspective.PNG)
+
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Database-perspective.PNG)
 
+
+Each of these perspectives has an interface layout for the specific editing environment. So there is a unique set of interface objects, toolbars, views, and features for each. You can change the perspective by selecting one of the above icons in the top-right corner of Oxygen XML Author or by selecting the perspective from the Window > Open Perspective menu.
 
 ## Creating a DITA map
 ### Why is this important?
