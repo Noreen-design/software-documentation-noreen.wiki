@@ -21,26 +21,13 @@ DITA stands for the Darwin Information Typing Architecture.
 ## How to download a trial version of OxygenXML Author
 
 1. Open your browser and navigate to https://www.oxygenxml.com
-2. Place your cursor over Products and you will see the following
-
-![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-products.PNG)
-
+2. Place your cursor over Products
 3. Select OxygenXML Author
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-author.PNG)
 
 4. Select Get a trial from the menu
-
-![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-author2.PNG)
-
-
-
 5. Fill in the form that appears and download your 30 day trial version
-
-![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/oxygenxml-author4.PNG)
-
-
-
 
 ## Before getting started
 ### Resources
