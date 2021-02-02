@@ -133,6 +133,8 @@ Regardless of the perspective or editing mode that you are working with, the def
 ## Creating your first XML Document
 Select File > New, or click the New button on the toolbar. The new document wizard appears.
 
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/new-xml-document.PNG)
+
 
 
 
