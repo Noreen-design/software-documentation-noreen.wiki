@@ -166,22 +166,61 @@ This is to see exactly where you are in the structure of your document.
 
 **Outline view**
 
-The Outline view shows you the structure of your document in outline format. You can use it to select elements, or to move elements around in the document.
+The Outline view shows you the structure of your document in outline format. You can use it to select elements, or to move elements around in your document.
 
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/outline-view.PNG)
 
-It's possible to configure the Outline view to determine what is shown for example; element names, attributes, and comments. You can also filter the Outline view to show only elements with a certain name.
+It's possible to configure the Outline view to organize what is shown for example; element names, attributes, and comments. You can also filter the Outline view to show only elements with a certain name.
 
 
 **Cut and Paste, Drag and Drop**
 
-You can cut and paste or drag and drop text, but when you do this in Author view, it is important to remember that you are actually moving blocks of XML. When you cut and paste or drag and drop a block of XML, the result has to be valid both where the content is inserted, and where it is removed from.
+If you cut and paste or drag and drop text, and when you do this in Author view, it is important to realize that you are moving blocks of XML. When you cut and paste or drag and drop a block of XML, the result has to be valid, both where the content is inserted, and where it was taken from.
 
-A big part of doing this correctly is to make sure that you pick up the right block of text in the first place. Using the breadcrumbs or Outline view, or showing tags and using them to select content, can help ensure that you are selecting the right chunk of XML.
+Make sure that you pick up the right block of text. By using the;
+* breadcrumbs 
+* or Outline view, 
+* or showing tags and using them to select content, 
+then you can be certain that you are selecting the right block of XML.
 
-If you do try to paste or drop a chunk of XML somewhere that is not valid, Oxygen XML Author warns you and tries to suggest actions that make it valid (such as by removing surrounding elements from the chunk you are moving, by creating a new element at the destination, or by inserting it in a nearby location).
+What happens if you do try to paste or drop a block of XML somewhere it is not valid?
+Oxygen XML Author warns you and tries to suggest actions that make it valid:
+* for example by removing surrounding elements from the block you are moving, 
+* by creating a new element at the destination, 
+* or by inserting it in a nearby location.
 
 If you are using Author mode, you can also switch to Text mode to see exactly which bits of XML you are selecting and moving.
+
+
+**Refactoring actions**
+
+You can perform many common structure edits, such as renaming an element or wrapping text in an element, using the actions in the Refactoring menu of the contextual menu (or the Document > Markup menu). More advanced refactoring operations are also available using the XML Refactoring tool that is available in the Tools menu.
+
+## Validating Your First Document
+
+Validation is the process of making sure that an XML document abides by the rules of its schema. If Oxygen XML Author knows how to find the schema, it validates the document for you as you type. Oxygen XML Author finds the schema automatically for most of the document types created from templates. However, in some cases, you may have to tell it how to find the schema.
+
+When Oxygen XML Author validates as you type, there is a small bar at the right edge of the editor that shows you if the document is invalid and where errors are found. If the indicator at the top of that bar is green, your document is valid. If the document is invalid, the indicator turns red and a red flag shows you where the errors are found. Click that flag to jump to the error. Remember that sometimes your document is invalid simply because the structure you are creating is not yet complete.
+
+In addition to problems with the validity of the XML document itself, Oxygen XML Author also reports warnings for a number of conditions, such as if your document contains a cross reference that cannot be resolved, or if Oxygen XML Author cannot find the schema specified by the document. The location of these warnings is marked in yellow on the validation bar. If the document contains warnings, but no errors, the validity indicator turns yellow.
+
+You can also validate your document at any time by selecting the Validate action from the Validation toolbar drop-down menu or the Document > Validate menu. When you validate in this manner, if errors are found, the validation result opens in a new pane at the bottom of the editor that shows each validation error on a separate line. Clicking the error takes you to the location in your document where the error was detected.
+Note: Be aware that the problem is sometimes in a different location from where the validator detects the error. To get more information about a validation error, right-click a validation error message, and select Show Message.
+
+
+
+## Proofing Your First Document
+
+Oxygen XML Author includes an automatic (as-you-type) spell checking feature, as well as a manual spell checking action. To check the spelling of your document manually, use the Check Spelling action on the toolbar or from the Edit menu.
+
+
+## Transforming Your First Document
+
+An XML document must be transformed to be published. Transformations are specific to the particular type of document you have created. For example, a DITA transformation cannot be used on a DocBook file, or vice versa. A single document type may have many multiple transformations that produce different kinds of outputs. For some document types, such a DITA, many different content files may be combined together by a transformation. You need to locate and launch a transformation that is appropriate for your document type and the kind of output you want to generate.
+
+Oxygen XML Author uses transformation scenarios to control the transformation process. Depending on the document type you have created, there may be several transformation scenarios already configured for your use. This may include the default transformation scenarios supplied by Oxygen XML Author or ones created by your organization.
+
+To see the list of transformations available for your document, select the Apply Transformation Scenario(s) action from the toolbar or the Document > Transformation menu. A list of available transformation scenarios is displayed. Choose one or more scenarios to apply, and click Apply associated. Exactly how your transformed content appears depends on how the transformation scenario is configured.
 
 
 
