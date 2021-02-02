@@ -42,18 +42,24 @@ can be found at https://www.oxygenxml.com
 
 In 'Other resources' you will be able to access learning DITA with Oxygen
 
+
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/other-resources2.PNG)
+
 
 On the blog page you will see it's possible to search for any information you may need
 
+
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/resources-blog.PNG)
 
+
 And on the Videos page you will find many videos, and under company > events you can find all past and upcoming events
+
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/useful-webinar-tips.PNG)
 
 
 To get the most out of OxygenXML Author, you can start here
+
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/getting-started-ug.PNG)
 
