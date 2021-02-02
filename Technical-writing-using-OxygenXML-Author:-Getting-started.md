@@ -64,20 +64,15 @@ To get the most out of OxygenXML Author, you can start here
 
 ![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/getting-started-ug.PNG)
 
-## Opening OxygenXML Author for the first time
-### What will you see?
-
-![This is another screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Welcome.PNG)
-
-
-
-The Welcome dialog box presents;
+## What you will see on opening OxygenXML Author for the first time
+The Welcome dialog box presenting;
 * upcoming events 
 * useful video demonstrations 
 * helpful resources 
 * the tip of the day
-* gives you easy access to recently used files and projects
-* and allows you to create new ones
+* it allows you to create new files and projects
+* and next time you open you will see that you have easy access to recently used files and projects
+
 
 
 ## Get to know the Interface
@@ -105,7 +100,7 @@ Each of these perspectives has an interface layout for the specific editing envi
 * Author - This mode enables you to edit in a WYSIWYG-like editor.
 > The Author editing mode in Oxygen XML Author allows you to visually edit XML documents in a user-friendly interface that is similar to a WYSIWYG word processor. Oxygen XML Author provides support for visually editing the most commonly used XML vocabularies in Author mode, including DITA, DocBook, TEI, and XHTML. Adding text content is as simple as doing so in a standard text editor but the content is rendered similar to how you will see it in the output. Tables, images, and media objects (such as videos) are also rendered comparable to the output.
 
-## Default layout
+### Default layout
 Regardless of the perspective or editing mode that you are working with, the default layout consists of the following areas:
 
 * Menus 
@@ -150,22 +145,30 @@ Every XML document type has a particular structure that you must follow as you w
 * When you create certain elements, you may find that your text gets a jagged red underline and you get a warning that your content is invalid. This is usually because the element you have just created requires certain other elements inside of it. Your document will be invalid until you create those elements. Oxygen XML Author helps you with this. If there is only one possible element that can go inside the element you just created, Oxygen XML Author creates it for you. However, if there is more than one possibility, you have to create the appropriate elements yourself. In many cases, Oxygen XML Author presents XML Quick Fixes that help you resolve errors by offering proposals to quickly fix problems such as missing required attributes or invalid elements.
 
 
-## How to edit your first document
+### How to edit your first document
 * Oxygen XML Author provides the normal cut, copy, and paste options as well as drag and drop editing. 
 Note: when you are editing an XML document, you have to make sure that your edits respect the structure of the XML document type. In fact, you are often editing the structure as well as the content of your document.
 * Oxygen XML Author provides many tools to help you edit your structure and to keep your structure valid while editing text.
 
 
-## The Document Breadcrumbs
+**The Document Breadcrumbs**
+
 Running along the top of the editor window, you'll see a set of breadcrumbs that shows you exactly where the insertion point is in the structure of your document. You can click any element in the breadcrumbs to select that entire element in your document.
 
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/breadcrumbs.PNG)
 
-## Show Tags
+**Show Tags**
+
 This is to see exactly where you are in the structure of your document.
 * You can show the tags graphically in the Author view. 
 * There are several levels of tag visibility that you can choose using the Tags Display Mode drop-down menu on the toolbar
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Tags.PNG)
+
+**Outline view**
+
+The Outline view shows you the structure of your document in outline format. You can use it to select elements, or to move elements around in the document.
+
+
 
 
 
