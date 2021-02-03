@@ -288,7 +288,13 @@ Note: A publication is not always represented by a single map. For instance, if 
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Dita-map.PNG)
 
 
+## Adding Existing Topics to a Map
 
+There are several ways to add a topic reference to a map. You can add a reference to a topic that is already open in the editor:
+1. Open the DITA topic in the main editing window.
+2. Right-click the DITA map in the DITA Maps Manager view and choose Reference to the currently edited file from the Append Child, Insert Before, or Insert After submenu.
+
+This opens the Insert Reference dialog box with all of the required fields already filled in for you.
 
 
 
