@@ -258,16 +258,36 @@ To see the list of transformations available for your document, select the Apply
 ## Creating a DITA Topic in Oxygen XML Author
 
 1. Select File > New or click the New button on the toolbar
+2. Go to Framework templates > DITA > topic and select the type of topic that you want to create
 
 ![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/create-dita-topic.PNG)
 
+3. Select a file path where it will be saved. You can also optionally specify a title.
 
+Note: If your organization has created DITA customizations, the appropriate template files may be in another location. 
+
+4. Select Create. 
+
+Eventually, you will need to add a reference to it in your DITA map.
+
+
+## DITA Maps
+* DITA maps are used to tie topics together
+* Other ways to tie topics together are with cross references, which generally need to be made between topics in the same root map. 
+* Output is created from a map and includes all the topics referenced by the map.
+
+Note: A publication is not always represented by a single map. For instance, if you are writing a book, you might use a submap to create each chapter and then organize the chapters in a main root map to create the book. 
 
 
 ## Creating a DITA map
-### Why is this important?
 
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+1. Select File > New or click the New button on the toolbar.
+2. Go to Framework templates > DITA Map > map and select the type of map you want to create.
+Choose whether you want to open the map in the Editor or in the DITA Maps Manager. Usually, opening it in the DITA Maps Manager is the best choice. The DITA Maps Manager presents a view of the DITA map that is similar to a table of contents.
+
+
+
+
 
 ### Example
 
