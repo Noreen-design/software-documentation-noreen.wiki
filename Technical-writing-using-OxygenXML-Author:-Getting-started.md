@@ -259,6 +259,7 @@ To see the list of transformations available for your document, select the Apply
 
 1. Select File > New or click the New button on the toolbar
 
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/create-dita-topic.PNG)
 
 
 
