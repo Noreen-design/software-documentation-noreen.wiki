@@ -283,7 +283,9 @@ Note: A publication is not always represented by a single map. For instance, if 
 
 1. Select File > New or click the New button on the toolbar.
 2. Go to Framework templates > DITA Map > map and select the type of map you want to create.
-Choose whether you want to open the map in the Editor or in the DITA Maps Manager. Usually, opening it in the DITA Maps Manager is the best choice. The DITA Maps Manager presents a view of the DITA map that is similar to a table of contents.
+3. Choose whether you want to open the map in the Editor or in the DITA Maps Manager. Usually, opening it in the DITA Maps Manager is the best choice. The DITA Maps Manager presents a view of the DITA map that is similar to a table of contents.
+
+
 
 
 
