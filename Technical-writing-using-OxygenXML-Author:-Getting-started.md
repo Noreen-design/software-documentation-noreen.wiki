@@ -285,6 +285,10 @@ Note: A publication is not always represented by a single map. For instance, if 
 2. Go to Framework templates > DITA Map > map and select the type of map you want to create.
 3. Choose whether you want to open the map in the Editor or in the DITA Maps Manager. Usually, opening it in the DITA Maps Manager is the best choice. The DITA Maps Manager presents a view of the DITA map that is similar to a table of contents.
 
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/Dita-map.PNG)
+
+
+
 
 
 
