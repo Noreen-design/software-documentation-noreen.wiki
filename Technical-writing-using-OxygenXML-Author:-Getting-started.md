@@ -380,8 +380,8 @@ Depending on the configuration of the transformation scenario, when the transfor
 
 ## Reference
 
-| col 1 | col2 | col3|
+| Frequently used shortkeys | Windows/Linux | Mac/OS X |
 ---|---|---
-| text | 
----|---
+
+https://www.oxygenxml.com/doc/versions/23.0/ug-author/topics/common-shortcut-keys.html
 
