@@ -261,6 +261,8 @@ To see the list of transformations available for your document, select the Apply
 
 
 
+
+
 ## Creating a DITA map
 ### Why is this important?
 
