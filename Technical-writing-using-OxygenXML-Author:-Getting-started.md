@@ -358,78 +358,11 @@ To validate a map:
 To publish output for a map:
 1. Click the Configure Transformation Scenario(s) button in the DITA Maps Manager view. This opens the Configure Transformation Scenario(s) dialog box.
 
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/config-transformation.PNG)
 
+3. Select the appropriate transformation depending on the type of output you desire.
+4. To change or view the configuration or storage options for a transformation scenario, select the transformation and click Edit.
+5. Click Apply associated.
 
-### Example
-
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept
-
-
-## Creating a task inside this DITA map
-
-### Summary
-
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
-
-### Prerequisites
-
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
-
-### Steps
-
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
-
-### Result
-
-_In this section provide information on the expected result, once the user performs the steps of the task._
-
-### Example
-
-_In this section example on performing the steps to achieve the expected result._
-
-
-
-
-
-
-
-# Reference
-
-### There are three different types of OxygenXML.
-
-
-| oXygen XML Editor | oXygen XML Developer | oXygen XML Author |
---- | --- | ---
-| oXygen XML Editor is the flagship product, containing both authoring and development support  | oXygen XML Developer is specially designed for developers | oXygen XML Author is based on visual editing and was specially created for the content authors |
----|---|---
-| Editor = Author + Developer | XML schema/ XSLT/ XQuery development and debugging | Keeps only the relevant authoring features of the Editor. Comes with support for common document types like DITA, Docbook, TEI, etc. |
----|---|---
-
-
-So if you need only to visually edit XML documents and publish them to various output formats, then you most probably need only the Author functionality.
-If you perchance need also to develop XSL stylesheets or schemas, then you need the development features as well, so you should consider the Editor. 
-
-
-note - can put in later - a table from the link below with all the common shortcut keys (can export it as html page from the site link below)
-https://www.oxygenxml.com/doc/versions/23.0/ug-author/topics/common-shortcut-keys.html
-
-for a full list of shortcut keys, its within the application Preferences > options , menu shortcut keys
-
-| col1 | col2 | col3 |
----|---|---
-| col1 text | col2 text | col3 text |
----|---|---
-
-
-
-### <Freestyle Heading>
-
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
-
-
-
-
-
-
-
+Depending on the configuration of the transformation scenario, when the transformation is finished, your output may automatically be opened in the appropriate application.
 
