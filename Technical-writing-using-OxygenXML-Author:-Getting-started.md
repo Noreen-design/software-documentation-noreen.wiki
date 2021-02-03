@@ -296,8 +296,67 @@ There are several ways to add a topic reference to a map. You can add a referenc
 
 This opens the Insert Reference dialog box with all of the required fields already filled in for you.
 
+![This is a screenshot of a software interface](https://github.com/Noreen-design/software-documentation-noreen/blob/main/insert-topic-reference.PNG)
+
+3. Select Insert and close to add a reference to your topic in the map.
+4. Save the DITA map.
+
+## Adding New Topics to a Map
+
+As you add topics to your map, you may want to create a new topic as a child or sibling of another topic. This is usually done at the map level.
+
+1. In the DITA Maps Manager, right-click the node in the current map where you want to add the new topic.
+2. Select one of the following actions:
+* Append Child > New - Select this action to insert the new topic as a child of the selected node. This action opens a New file dialog box that allows you to select the type of document and assists you with naming it. After you have configured your new topic, click Create.
+* Insert Before > New - Select this action to insert the new topic as a sibling to the current node, before it. This action opens a New file dialog box that allows you to select the type of document and assists you with naming it. After you have configured your new topic, click Create.
+* Insert After > New - Select this action to insert the new topic as a sibling to the current node, after it. This action opens a New file dialog box that allows you to select the type of document and assists you with naming it. After you have configured your new topic, click Create.
+* Duplicate - Select this action to create a copy of the selected topic and insert it as a sibling. This action opens a dialog box that allows you to choose the file name and location for the newly created copy of the topic. After you have selected the name and path for your new topic, click OK.
+
+Note: The value of the root ID is generated taking the Use the file name as the value of the root ID attribute option from the DITA > Topics preferences page into account. When the option is deselected, a unique ID is generated.
+
+The new topic is now referenced (as a <topicref>) in the DITA map at the location where you inserted it and the new topic is opened in the editor.
+
+3. Save the DITA map.
+You can also change the order and nesting of topics in the DITA Maps Manager view by doing either of the following:
+* Select the topic to move while holding down the Alt key and use the arrow keys to move it around.
+* Use the mouse to drag and drop the topic to the desired location.
+
+> The way your parent and child topics are organized in any particular output depends on both the configuration of those topics in the map and the rules of the output transformation that is applied to them. Do not assume that your topics must have the same organization for all output types. The map defines the organization of the topics, not the topics themselves. It is possible to create a variety of maps, each with different organization and configuration options to produce a variety of outputs.
 
 
+## Adding Submaps
+
+> If you have a large set of information, such as a long book or extensive help system, a single map can become long and difficult to manage. To make it easier to manage, you can break up the content into smaller submaps. A submap might represent a chapter of a book, a section of a user manual, or a page on a website. To build a publication out of these smaller maps, you must add them to a map that represents the overall publication.
+
+To add a child map to the current map:
+
+1. Right-click the parent DITA map in the DITA Maps Manager view and choose Append child > Map reference. This opens the Insert Reference dialog box with all of the required fields already filled in for you.
+
+2. You can fill in additional information in the various tabs in this dialog box or add it to the map later.
+3. Select Insert and close to add a reference to your submap in the main map.
+4. Save the main DITA map.
+
+
+## Validating a Map
+
+As with your individual topics, it is important to validate your maps. Oxygen XML Author provides a validation function for DITA maps that does more than simply validating that the XML is well formed. It also does the following:
+
+* Validates all of the relationships defined in the maps.
+* Validates all of the files that are included in the map.
+* Validates all of the links that are expressed in the files.
+Validating the map that describes your entire publication validates all the files that make up the publication and all of the relationships between them.
+To validate a map:
+1. Click the Validate and Check for Completeness button in the DITA Maps Manager view. This opens the DITA Map Completeness Check dialog box.
+2. Select any of the various options you want to check.
+3. Click Check to run the validation process.
+
+
+## Publishing Your Topics
+
+> As noted previously, in DITA standards you usually do not publish output from an individual topic. Instead, you create published output by running a DITA transformation on a map. This collects all the topics that are referenced in the map, organizes them, and produces output in a particular format. By default, Oxygen XML Author uses the transformations provided by the DITA Open Toolkit for publishing to various output formats (such as PDF, WebHelp or EPUB). Your organization may have created various custom transformations or modified the built-in DITA Open Toolkit transformations. In either case, Oxygen XML Author manages them by using transformation scenarios.
+
+To publish output for a map:
+1. Click the Configure Transformation Scenario(s) button in the DITA Maps Manager view. This opens the Configure Transformation Scenario(s) dialog box.
 
 
 
