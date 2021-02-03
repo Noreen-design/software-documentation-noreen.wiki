@@ -189,22 +189,40 @@ Oxygen XML Author warns you and tries to suggest actions that make it valid:
 * by creating a new element at the destination, 
 * or by inserting it in a nearby location.
 
-If you are using Author mode, you can also switch to Text mode to see exactly which bits of XML you are selecting and moving.
+From Author mode, you can switch to Text mode to see exactly which bits of XML you are selecting and moving.
 
 
 **Refactoring actions**
 
-You can perform many common structure edits, such as renaming an element or wrapping text in an element, using the actions in the Refactoring menu of the contextual menu (or the Document > Markup menu). More advanced refactoring operations are also available using the XML Refactoring tool that is available in the Tools menu.
+By using the actions in the Refactoring menu of the contextual menu (or the Document > Markup menu) you can perform many common structure edits, for example: 
+* renaming an element or wrapping text in an element 
+* more advanced refactoring operations are also available using the XML Refactoring tool in the Tools menu
 
 ## Validating Your First Document
 
-Validation is the process of making sure that an XML document abides by the rules of its schema. If Oxygen XML Author knows how to find the schema, it validates the document for you as you type. Oxygen XML Author finds the schema automatically for most of the document types created from templates. However, in some cases, you may have to tell it how to find the schema.
+**What does 'Validation' mean?**
 
-When Oxygen XML Author validates as you type, there is a small bar at the right edge of the editor that shows you if the document is invalid and where errors are found. If the indicator at the top of that bar is green, your document is valid. If the document is invalid, the indicator turns red and a red flag shows you where the errors are found. Click that flag to jump to the error. Remember that sometimes your document is invalid simply because the structure you are creating is not yet complete.
+* Validation is the process of making sure that an XML document abides by the rules of its schema. 
+* If Oxygen XML Author knows how to find the schema, it validates the document for you as you type. 
+* Oxygen XML Author finds the schema automatically for most of the document types created from templates. 
+* However, in some cases, you may have to tell it how to find the schema.
 
-In addition to problems with the validity of the XML document itself, Oxygen XML Author also reports warnings for a number of conditions, such as if your document contains a cross reference that cannot be resolved, or if Oxygen XML Author cannot find the schema specified by the document. The location of these warnings is marked in yellow on the validation bar. If the document contains warnings, but no errors, the validity indicator turns yellow.
+
+**What 'Validation' problems can you have?**
+
+
+* When Oxygen XML Author validates as you type, there is a small bar at the right edge of the editor that shows you if the document is invalid and where errors are found. If the indicator at the top of that bar is green, your document is valid. If the document is invalid, the indicator turns red and a red flag shows you where the errors are found. 
+* Click that flag to jump to the error. Remember that sometimes your document is invalid simply because the structure you are creating is not yet complete.
+
+In addition to problems with the validity of the XML document itself, Oxygen XML Author also reports warnings for a number of conditions, for example;
+
+*  if your document contains a cross reference that cannot be resolved, 
+* or if Oxygen XML Author cannot find the schema specified by the document. 
+
+The location of these warnings is marked in yellow on the validation bar. If the document contains warnings, but no errors, the validity indicator turns yellow.
 
 You can also validate your document at any time by selecting the Validate action from the Validation toolbar drop-down menu or the Document > Validate menu. When you validate in this manner, if errors are found, the validation result opens in a new pane at the bottom of the editor that shows each validation error on a separate line. Clicking the error takes you to the location in your document where the error was detected.
+
 Note: Be aware that the problem is sometimes in a different location from where the validator detects the error. To get more information about a validation error, right-click a validation error message, and select Show Message.
 
 
@@ -216,11 +234,30 @@ Oxygen XML Author includes an automatic (as-you-type) spell checking feature, as
 
 ## Transforming Your First Document
 
-An XML document must be transformed to be published. Transformations are specific to the particular type of document you have created. For example, a DITA transformation cannot be used on a DocBook file, or vice versa. A single document type may have many multiple transformations that produce different kinds of outputs. For some document types, such a DITA, many different content files may be combined together by a transformation. You need to locate and launch a transformation that is appropriate for your document type and the kind of output you want to generate.
+An XML document must be transformed to be published. 
+
+**Points on Transforming**
+
+* Transformations are specific to the particular type of document you have created. For example, a DITA transformation cannot be used on a DocBook file, or vice versa. 
+* A single document type may have many multiple transformations that produce different kinds of outputs. 
+* For some document types, such a DITA, many different content files may be combined together by a transformation. 
+* You need to locate and launch a transformation that is appropriate for your document type and the kind of output you want to generate.
 
 Oxygen XML Author uses transformation scenarios to control the transformation process. Depending on the document type you have created, there may be several transformation scenarios already configured for your use. This may include the default transformation scenarios supplied by Oxygen XML Author or ones created by your organization.
 
 To see the list of transformations available for your document, select the Apply Transformation Scenario(s) action from the toolbar or the Document > Transformation menu. A list of available transformation scenarios is displayed. Choose one or more scenarios to apply, and click Apply associated. Exactly how your transformed content appears depends on how the transformation scenario is configured.
+
+
+## Understanding DITA Topics
+
+* A DITA topic is not associated with a single published document. It is a separate entity that can potentially be included in many different books, help systems, or websites. 
+* When you write a DITA topic you are not writing a book, a help system, or a website. You are writing an individual piece of content. 
+* Most of your topics are actually related to other topics, and those relationships can affect how you write and handle things such as links and content reuse. 
+
+
+## Creating a DITA Topic in Oxygen XML Author
+
+1. Select File > New or click the New button on the toolbar
 
 
 
