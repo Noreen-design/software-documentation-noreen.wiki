@@ -28,9 +28,7 @@ DITA stands for the Darwin Information Typing Architecture.
 16. [Adding Submaps](#Adding-Submaps)
 17. [Validating a Map](#Validating-a-Map)
 18. [Publishing Your Topics](#Publishing-Your-Topics)
-
-6. [Creating a task inside this DITA map](#Creating-a-task-inside-this-DITA-map)
-7. [Reference](#Reference)
+19. [Reference](#Reference) 
 
 
 ## How to download a trial version of OxygenXML Author
@@ -380,6 +378,10 @@ To publish output for a map:
 
 Depending on the configuration of the transformation scenario, when the transformation is finished, your output may automatically be opened in the appropriate application.
 
+## Reference
+
 | col 1 | col2 | col3|
 ---|---|---
+| text | 
+---|---
 
