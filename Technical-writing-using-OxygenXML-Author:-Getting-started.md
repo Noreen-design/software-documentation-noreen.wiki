@@ -380,3 +380,6 @@ To publish output for a map:
 
 Depending on the configuration of the transformation scenario, when the transformation is finished, your output may automatically be opened in the appropriate application.
 
+| col 1 | col2 | col3|
+---|---|---
+
